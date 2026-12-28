@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نامە</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #111827;
+      color: #f9fafb;
+      display: flex;
+      min-height: 100vh;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+    .card {
+      background: #1f2937;
+      padding: 28px;
+      border-radius: 16px;
+      max-width: 420px;
+      width: 100%;
+    }
+    #msg {
+      line-height: 1.8;
+      font-size: 17px;
+      margin: 0;
+    }
+    button {
+      margin-top: 18px;
+      padding: 12px 22px;
+      border: 0;
+      border-radius: 10px;
+      background: #ef4444;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <p id="msg">ڕاز، ڕاستییەکەی دڵم بەوە تەنگە بەینمان وا بووە. هیچ مەبەستێکی خراپم نەبووە، بەڵام ئەگەر بە قسەیەک یان بێدەنگییەک دڵتم ڕەنجاندبێت، لە دڵەوە داوای لێبووردن دەکەم. هاوڕێیەتیی تۆ لام زۆر گرنگە؛ دەزانم هەڵەم کرد و مافی خۆتە دڵگران بیت. پاساو ناهێنمەوە، تەنها دەمەوێت بڵێم بەڕاستی پەشیمانم.</p>
+    <button onclick="playSound()">کردنەوەی دەنگ</button>
+    <audio id="snd" src="sound.mp3"></audio>
+  </div>
+
+  <script>
+    function playSound() {
+      const a = document.getElementById("snd");
+      a.currentTime = 0;
+      a.play();
+    }
+  </script>
+</body>
+</html>
